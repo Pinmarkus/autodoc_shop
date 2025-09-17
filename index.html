@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDoc - Magazin de piese auto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Auto<span>Doc</span></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="active">Acasă</a></li>
+                    <li><a href="#products">Produse</a></li>
+                    <li><a href="#about">Despre Noi</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="#" id="cart-btn" class="btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div id="auth-buttons">
+                    <a href="login.html" id="login-btn" class="btn">Autentificare</a>
+                    <a href="register.html" id="register-btn" class="btn btn-outline">Înregistrare</a>
+                </div>
+                <div id="user-menu" style="display: none;">
+                    <div class="user-dropdown">
+                        <button class="user-dropbtn">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="username-display"></span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="user-dropdown-content">
+                            <a href="#" id="profile-link"><i class="fas fa-user"></i> Profilul meu</a>
+                            <a href="#" id="orders-link"><i class="fas fa-box"></i> Comenzile mele</a>
+                            <a href="#" id="settings-link"><i class="fas fa-cog"></i> Setări</a>
+                            <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Deconectare</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Piese auto de calitate la prețuri accesibile</h2>
+                <p>Găsește toate piesele necesare pentru mașina ta la un singur click</p>
+                <a href="#products" class="btn btn-primary">Vezi produse</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Caută produse...">
+                <button class="btn btn-primary" id="search-btn">
+                    <i class="fas fa-search"></i> Caută
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section" id="brands">
+        <div class="container">
+            <h2 class="section-title">Mărci Disponibile</h2>
+            <div class="brands-grid">
+                <div class="brand-card" data-brand="audi">
+                    <img src="https://www.carlogos.org/car-logos/audi-logo-2016-640.png" alt="Audi">
+                </div>
+                <div class="brand-card" data-brand="bmw">
+                    <img src="https://www.carlogos.org/car-logos/bmw-logo-1997-download.png" alt="BMW">
+                </div>
+                <div class="brand-card" data-brand="mercedes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg" alt="Mercedes">
+                </div>
+                <div class="brand-card" data-brand="volkswagen">
+                    <img src="https://www.carlogos.org/logo/Volkswagen-logo-2019-1500x1500.png" alt="Volkswagen">
+                </div>
+                <div class="brand-card" data-brand="porsche">
+                    <img src="https://www.carlogos.org/car-logos/porsche-logo-2014-full-download.png" alt="Porsche">
+                </div>
+                <div class="brand-card" data-brand="toyota">
+                    <img src="https://www.carlogos.org/car-logos/toyota-logo-2020-europe-download.png" alt="Toyota">
+                </div>
+                <div class="brand-card" data-brand="honda">
+                    <img src="https://www.carlogos.org/logo/Honda-logo-1920x1080.png" alt="Honda">
+                </div>
+                <div class="brand-card" data-brand="nissan">
+                    <img src="https://www.carlogos.org/car-logos/nissan-logo-2020-black.png" alt="Nissan">
+                </div>
+                <div class="brand-card" data-brand="ford">
+                    <img src="https://www.carlogos.org/car-logos/ford-logo-2017-download.png" alt="Ford">
+                </div>
+                <div class="brand-card" data-brand="volvo">
+                    <img src="https://www.carlogos.org/logo/Volvo-logo-2014-1920x1080.png" alt="Volvo">
+                </div>
+                <div class="brand-card" data-brand="hyundai">
+                    <img src="https://www.carlogos.org/logo/Hyundai-logo-silver-2560x1440.png" alt="Hyundai">
+                </div>
+                <div class="brand-card" data-brand="kia">
+                    <img src="https://www.carlogos.org/logo/Kia-logo-2560x1440.png" alt="Kia">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Produse Populare</h2>
+            <div class="products-grid">
+                <!-- Products will be loaded dynamically via JavaScript -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Product">
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-cart">Adaugă în coș</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <h3>Nume Produs</h3>
+                        <p class="product-category">Categorie</p>
+                        <p class="product-price">599.99 MDL</p>
+                    </div>
+                </div>
+                <!-- More product cards will be added dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Autentificare</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Parolă</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Intră în cont</button>
+            </form>
+            <p>Nu ai cont? <a href="#" id="show-register">Înregistrează-te</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="register-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Înregistrare</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="register-name">Nume complet</label>
+                    <input type="text" id="register-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Parolă</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm-password">Confirmă parola</label>
+                    <input type="password" id="register-confirm-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Înregistrează-te</button>
+            </form>
+            <p>Ai deja cont? <a href="#" id="show-login">Autentifică-te</a></p>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Coșul tău</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be added dynamically -->
+            <p class="empty-cart">Coșul tău este gol</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">0.00 MDL</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Finalizează comanda</button>
+        </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">Despre Noi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Peste 10 ani de experiență în piese auto în Republica Moldova</h3>
+                    <p>AutoDoc este unul dintre liderii de piață în distribuția de piese auto de calitate în Republica Moldova. Cu o istorie bogată și o echipă de specialiști pasionați, ne-am dedicat oferirii celei mai bune experiențe de cumpărare pentru clienții noștri.</p>
+                    
+                    <div class="features-pyramid">
+                        <div class="pyramid-row">
+                            <div class="feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Garanție 100%</h4>
+                                <p>Toate produsele sunt acoperite de garanție și provin de la furnizori de încredere din întreaga lume.</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-truck"></i>
+                                <h4>Livrare rapidă</h4>
+                                <p>Livrăm oriunde în Republica Moldova în maxim 24-48 de ore lucrătoare.</p>
+                            </div>
+                        </div>
+                        <div class="pyramid-row">
+                            <div class="feature feature-center">
+                                <i class="fas fa-headset"></i>
+                                <h4>Suport dedicat</h4>
+                                <p>Echipa noastră este disponibilă pentru orice întrebare sau nelămurire, de luni până vineri, între orele 9:00-18:00.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contactează-ne</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Date de contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> str. M. Eminescu 12, Chișinău, Republica Moldova, MD-2012</p>
+                    <p><i class="fas fa-phone"></i> +373 22 123 456</p>
+                    <p><i class="fas fa-mobile-alt"></i> +373 60 123 456</p>
+                    <p><i class="fas fa-envelope"></i> contact@autodoc.md</p>
+                    <p><i class="fas fa-clock"></i> Luni - Vineri: 9:00 - 18:00<br>Sâmbătă: 9:00 - 14:00<br>Duminică: Închis</p>
+                    
+                </div>
+                <div class="contact-form">
+                    <h3>Trimite-ne un mesaj</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Nume complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Adresă de email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Număr de telefon" pattern="[0-9+\-() ]+">
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="" disabled selected>Selectează subiectul</option>
+                                <option value="intrebare">Întrebare despre produse</option>
+                                <option value="comanda">Stare comandă</option>
+                                <option value="retur">Retur sau garanție</option>
+                                <option value="alta">Altceva</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Mesajul tău" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Trimite mesaj</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoDoc</h3>
+                    <p>Magazin online de piese auto de încredere</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Link-uri rapide</h3>
+                    <ul>
+                        <li><a href="#home">Acasă</a></li>
+                        <li><a href="#products">Produse</a></li>
+                        <li><a href="#about">Despre Noi</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: contact@autodoc.ro</p>
+                    <p>Telefon: +40 123 456 789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoDoc. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth-handler.js"></script>
+</body>
+</html>
